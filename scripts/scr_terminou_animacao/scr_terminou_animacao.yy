@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_terminou_animacao",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_terminou_animacao",
+  "parent":{
+    "name":"sistemas",
+    "path":"folders/Scripts/sistemas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

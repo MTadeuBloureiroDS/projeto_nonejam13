@@ -13,13 +13,11 @@ function DashComponent(_owner, _movement_actual) constructor{
           
       step = function() 
       { 
-        show_debug_message(timer)
         timer--; 
         if (timer <= 0) {
         	timer = 0
         }
         if (timer <= 0) { 
-            show_debug_message(owner.inpts.max_speed_base) 
             owner.inpts.max_speed = owner.inpts.max_speed_base 
         }
       } 

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_AtaqueComponent",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_AtaqueComponent",
+  "parent":{
+    "name":"components",
+    "path":"folders/Scripts/components.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

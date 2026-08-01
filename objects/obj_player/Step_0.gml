@@ -5,7 +5,7 @@
 mv.step()
 inpts.step()
 dash.step()
+atk.step()
 
 
 mv.set_speed(inpts.set_inputs())
-
