@@ -8,9 +8,9 @@ function BossMaestro2(_owner) constructor {
     
     trocar_estado = function(_novo_estado)
     {
-        show_message("troquei")
         Estado_atual = _novo_estado
         flag = false
+        show_message(Estado_atual)
     }
     
     

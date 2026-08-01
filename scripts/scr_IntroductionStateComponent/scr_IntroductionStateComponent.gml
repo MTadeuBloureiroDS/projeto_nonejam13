@@ -25,6 +25,8 @@ function IntroductionStateComponent(_owner, _tempo_introduc) constructor {
             if (timer_introduc <= 0) {
             	//posso dar a devolução
                 global.Event_bus.emit("devolucao_introducao", {})
+                pode_rodar = false
+                timer_introduc = tempo_introduc
             }
         }
     }
