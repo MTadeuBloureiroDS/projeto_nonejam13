@@ -3,4 +3,5 @@
 
 //chamando os components
 mv = new SetSpeedComponent(self, .15, obj_chao)
-inpts = new InputsPlayerComponent(self, 12)
+inpts = new InputsPlayerComponent(self, 16)
+dash = new DashComponent(self, inpts.max_speed)

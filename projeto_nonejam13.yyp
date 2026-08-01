@@ -40,6 +40,7 @@
     {"id":{"name":"obj_chao","path":"objects/obj_chao/obj_chao.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scr_DashComponent","path":"scripts/scr_DashComponent/scr_DashComponent.yy",},},
     {"id":{"name":"scr_event_bus","path":"scripts/scr_event_bus/scr_event_bus.yy",},},
     {"id":{"name":"scr_InputsPlayerComponent","path":"scripts/scr_InputsPlayerComponent/scr_InputsPlayerComponent.yy",},},
     {"id":{"name":"scr_SetSpeedComponent","path":"scripts/scr_SetSpeedComponent/scr_SetSpeedComponent.yy",},},

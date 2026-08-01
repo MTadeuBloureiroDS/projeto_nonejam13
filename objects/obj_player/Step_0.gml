@@ -3,6 +3,9 @@
 
 //chamando o step do componente
 mv.step()
+inpts.step()
+dash.step()
 
 
 mv.set_speed(inpts.set_inputs())
+

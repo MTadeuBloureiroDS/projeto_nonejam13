@@ -4,24 +4,25 @@ function InputsPlayerComponent(_owner, _max_speed) constructor {
     
    //create
     
-    max_speed = _max_speed
+    max_speed_base = _max_speed
+    max_speed = max_speed_base
     owner = _owner
+    keyboard_set_map(vk_up, ord("W"))
+    keyboard_set_map(vk_down, ord("S"))
+    keyboard_set_map(vk_left, ord("A"))
+    keyboard_set_map(vk_right, ord("D")) 
+    keyboard_set_map(vk_enter, vk_space)
+    tempo = game_get_speed(gamespeed_fps)/2
+    timer = 0
     
     set_inputs = function()
     {
         //setando os inputs e  mapas
         var _up = keyboard_check(ord("W"));
-        keyboard_set_map(vk_up, ord("W"))
-        
         var _down = keyboard_check(ord("S"));
-        keyboard_set_map(vk_down, ord("S"))
-        
         var _left = keyboard_check(ord("A"));
-        keyboard_set_map(vk_left, ord("A"))
-        
         var _right = keyboard_check(ord("D"));
-        keyboard_set_map(vk_right, ord("D")) 
-        keyboard_set_map(vk_enter, vk_space)
+        
         
          if ((_up xor _down) || (_left xor _right)) {
             var _dir = point_direction(0,0,(_right-_left),(_down - _up));
@@ -33,6 +34,13 @@ function InputsPlayerComponent(_owner, _max_speed) constructor {
     
     step = function()
     {
-        
+        if (keyboard_check_pressed(vk_space) && max_speed == max_speed_base && timer <=0) {
+        	global.Event_bus.emit("ativa_dash",{})
+            timer = tempo
+        }
+        timer--;
+        if (timer <= 0) {
+        	timer = 0
+        }
     } 
 }
