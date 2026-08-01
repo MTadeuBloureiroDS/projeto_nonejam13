@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_SetSpeedComponent",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_SetSpeedComponent",
+  "parent":{
+    "name":"components",
+    "path":"folders/Scripts/components.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
