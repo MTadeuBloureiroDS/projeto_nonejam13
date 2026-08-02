@@ -24,20 +24,18 @@ function IdleStateComponent(_owner, _tempo_mudar,_chance_ataque) constructor {
     //step
     step = function()
     {
+        
         if (pode_rodar) {
         	var _random_num = irandom(100)
             timer_mudar--;
-            show_debug_message("timer_idle: "+string(timer_mudar))
             if (timer_mudar <= 0) {
             	if (_random_num <= chance_ataque) {
                 	global.Event_bus.emit("devolucao_idle",{})
-                    show_message("JACKPOT!!!")
                     chance_ataque = chance_base
                     pode_rodar = false
                 }else {
                 	timer_mudar = tempo_mudar
                     chance_ataque+=15;
-                    show_message("Infelizmente n foi, chance em:" + string(chance_ataque))
                 }
             }
         }

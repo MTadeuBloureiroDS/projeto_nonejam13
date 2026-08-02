@@ -9,7 +9,6 @@ function IntroductionStateComponent(_owner, _tempo_introduc) constructor {
     //agora fazemos a função do subscribe
     ativar_estado = function()
     {
-        show_message("TO INTRODUTO")
         timer_introduc = tempo_introduc
         pode_rodar = true
     }
@@ -21,7 +20,6 @@ function IntroductionStateComponent(_owner, _tempo_introduc) constructor {
     {
         if (pode_rodar) {
         	timer_introduc--;
-            show_debug_message(timer_introduc)
             if (timer_introduc <= 0) {
             	//posso dar a devolução
                 global.Event_bus.emit("devolucao_introducao", {})
