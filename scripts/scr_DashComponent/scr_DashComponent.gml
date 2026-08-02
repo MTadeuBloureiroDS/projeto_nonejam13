@@ -1,7 +1,7 @@
 function DashComponent(_owner, _movement_actual) constructor{
       //create 
       owner = _owner 
-      vel_dash = _movement_actual * 5 
+      vel_dash = _movement_actual * 3
       tempo_dash = game_get_speed(gamespeed_fps)/6 
       timer = 0 
       incrementa_speed = function() 

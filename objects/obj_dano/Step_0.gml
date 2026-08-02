@@ -1,5 +1,5 @@
-x = meu_pai.x + offset_x * 4
-y = meu_pai.y + offset_y * 4
+x = meu_pai.x + offset_x
+y = meu_pai.y + offset_y 
 
 var _qtd = instance_place_list(x,y,obj_teste_dano, lista_colisoes, 0)
 

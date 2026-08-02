@@ -14,8 +14,6 @@ function AtaqueComponent(_owner, _duration_atk, _dano ) constructor
         instancia = instance_create_layer(owner.x,owner.y,"instances", obj_dano)
         instancia.meu_pai = owner
         instancia.dano = dano
-        instancia.image_xscale = 1.5
-        instancia.image_yscale = 1.5
         instancia.minha_dir = owner.inpts.move_dir
         timer_atk = 0
     }
