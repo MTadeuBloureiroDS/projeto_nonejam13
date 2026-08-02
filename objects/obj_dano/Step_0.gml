@@ -1,7 +1,7 @@
 x = meu_pai.x + offset_x
 y = meu_pai.y + offset_y 
 
-var _qtd = instance_place_list(x,y,obj_teste_dano, lista_colisoes, 0)
+var _qtd = instance_place_list(x,y,itens_que_pode_dar_dano, lista_colisoes, 0)
 
 
 //checar se quem eu colidi não esta na lista

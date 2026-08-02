@@ -24,3 +24,4 @@ else
 offset_x = look_dir[0] * 20
 offset_y = look_dir[1] * 20
 
+itens_que_pode_dar_dano = [obj_teste_dano, Obj_Boss]

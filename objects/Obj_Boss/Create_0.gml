@@ -1,0 +1,4 @@
+
+hp = new HearthComponent(self,1000)
+maestro = new BossMaestro2(self)
+introduc = new IntroductionStateComponent(self, game_get_speed(gamespeed_fps) * 5)

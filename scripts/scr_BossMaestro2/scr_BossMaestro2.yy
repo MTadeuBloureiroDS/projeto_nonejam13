@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_BossMaestro2",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_BossMaestro2",
+  "parent":{
+    "name":"BossComponents",
+    "path":"folders/Scripts/components/BossComponents.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
