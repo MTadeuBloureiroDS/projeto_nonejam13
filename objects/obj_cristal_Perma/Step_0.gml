@@ -1,3 +1,15 @@
 if (hp.vida_atual <= 0) {
-	instance_destroy(id)
+    for (var i = 0; i < ds_list_size(global.cristais) - 1; i++) {
+    	if (global.cristais[i] == id) {
+        	ds_list_delete(global.cristais,i)
+            instance_destroy(id)
+        }
+    }
+}
+show_debug_message(ds_list_size(global.cristais))
+if (ds_list_size(global.cristais) > limite) {
+    show_message("TA MAIOR")
+    var _velho = global.cristais[| 0]
+    instance_destroy(_velho)
+    ds_list_delete(global.cristais, 0)
 }

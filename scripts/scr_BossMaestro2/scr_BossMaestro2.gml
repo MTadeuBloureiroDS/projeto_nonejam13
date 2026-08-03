@@ -13,7 +13,6 @@ function BossMaestro2(_owner) constructor {
         Estado_atual = _novo_estado
         proximo_estado = _proximo_estado
         flag = false
-        show_message(Estado_atual)
     }
     
     

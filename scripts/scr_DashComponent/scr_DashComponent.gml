@@ -6,8 +6,9 @@ function DashComponent(_owner, _movement_actual) constructor{
       timer = 0 
       incrementa_speed = function() 
       { 
-         owner.inpts.max_speed = vel_dash
-         timer = tempo_dash 
+        owner.inpts.max_speed = vel_dash
+        timer = tempo_dash 
+        obj_player.hp.invuneravel(tempo_dash)
       } 
       global.Event_bus.subscribe("ativa_dash", incrementa_speed) 
           

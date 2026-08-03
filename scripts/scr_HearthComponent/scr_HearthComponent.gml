@@ -4,12 +4,13 @@ function HearthComponent(_owner, _max_health) constructor {
     max_health = _max_health
     vida_atual = max_health
     invuneravel_flag = false
-    invuneravel_tempo = game_get_speed(gamespeed_fps)*1.5
+    invuneravel_tempo = 0
     invuneravel_timer = 0
     
     
-        invuneravel = function()
+        invuneravel = function(_tempo_inv)
     {
+        invuneravel_tempo = _tempo_inv
         invuneravel_timer = invuneravel_tempo
         invuneravel_flag = true
     }

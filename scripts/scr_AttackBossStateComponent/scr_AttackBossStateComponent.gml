@@ -3,19 +3,13 @@ function AttackBossStateComponent( _owner) constructor {
     owner = _owner
     randomise()
     
-    teste2 = function(_owner)
-    {
-        show_message("RAAARG, ATAQUEEI2!")
-        global.Event_bus.emit("Atacou?",{})
-    }
-    
     
     //variavel que guarda os ataques
     ataques = [
            [
                //array que vai guardar todos os ataques da fase 1
                 AttackCrystalRelexComponent,
-                teste2
+                AttackCrystalCircleComponent
            ],
            [
                //array que vai guardar todos os ataques da fase 2
@@ -39,7 +33,6 @@ function AttackBossStateComponent( _owner) constructor {
     sorteia_ataque = function()
     {
         if (pode_atacar) {
-        	show_message(array_length(ataques[0]))
             //primeiro, verificando se o array tem coisa
             if (array_length(ataques[0]) != 0) {
                 do {
