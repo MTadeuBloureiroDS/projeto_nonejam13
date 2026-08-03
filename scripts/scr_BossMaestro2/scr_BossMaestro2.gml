@@ -6,6 +6,7 @@ function BossMaestro2(_owner) constructor {
     Estado_atual = noone
     proximo_estado = noone
     flag = false
+    fase_atual = 0
     
     trocar_estado = function(_novo_estado, _proximo_estado)
     {
@@ -25,7 +26,7 @@ function BossMaestro2(_owner) constructor {
     global.Event_bus.subscribe("devolucao_idle", 
     function()
     {
-        trocar_estado("transicao","introducao")
+        trocar_estado("transicao","ataque")
     })
     global.Event_bus.subscribe("devolucao_transicao", 
     function ()
@@ -33,7 +34,11 @@ function BossMaestro2(_owner) constructor {
         Estado_atual = proximo_estado
         flag = false
     })
-    
+    global.Event_bus.subscribe("devolucao_ataque", 
+    function()
+    {
+        trocar_estado("transicao","idle")
+    })
 
     
     
@@ -59,6 +64,13 @@ function BossMaestro2(_owner) constructor {
                         flag = true
                         global.Event_bus.emit("mensagem_transicao",{
                             tempo : 60
+                        })
+                    }
+            case "ataque":
+                     if (!flag) {
+                        flag = true
+                        global.Event_bus.emit("mensagem_ataque",{
+                            fase : fase_atual
                         })
                     }
                 break;

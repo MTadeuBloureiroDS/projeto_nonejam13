@@ -6,6 +6,7 @@ mv.step()
 inpts.step()
 dash.step()
 atk.step()
-
+hp.step()
+show_debug_message(hp.vida_atual)
 
 mv.set_speed(inpts.set_inputs())
