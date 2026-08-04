@@ -10,8 +10,8 @@
   "name":"obj_cristal_Perma",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"ataques",
+    "path":"folders/Objetos/ataques.yy",
   },
   "parentObjectId":{
     "name":"Obj_Boss",

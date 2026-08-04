@@ -10,8 +10,8 @@
   "name":"obj_cristal_circulo",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"ataques",
+    "path":"folders/Objetos/ataques.yy",
   },
   "parentObjectId":null,
   "persistent":false,

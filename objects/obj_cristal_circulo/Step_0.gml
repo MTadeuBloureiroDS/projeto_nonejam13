@@ -16,7 +16,7 @@ var _dist = point_distance(
 
 if (abs(_dist - raio) <= espessura) {
 	obj_player.hp.dano(1)
-    if (obj_player.inpts.max_speed == obj_player.inpts.max_speed_base) {
+    if (obj_player.inpts.max_speed == obj_player.inpts.max_speed_base && obj_player.hp.invuneravel_flag = false) {
 	   obj_player.hp.invuneravel(game_get_speed(gamespeed_fps)*1.5)
     }
 }

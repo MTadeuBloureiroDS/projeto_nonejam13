@@ -1,7 +1,7 @@
 if (hp.vida_atual <= 0) {
-    for (var i = 0; i < ds_list_size(global.cristais) - 1; i++) {
-    	if (global.cristais[i] == id) {
-        	ds_list_delete(global.cristais,i)
+    for (var i = 0; i < ds_list_size(global.cristais); i++) {
+    	if (global.cristais[| i] == id) {
+            ds_list_delete(global.cristais,i)
             instance_destroy(id)
         }
     }

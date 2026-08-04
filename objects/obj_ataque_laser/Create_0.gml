@@ -1,0 +1,9 @@
+ alvo_x = 0
+ alvo_y = 0
+image_xscale = 1
+tempo = game_get_speed(gamespeed_fps)*5
+timer = tempo
+nivel = 1
+lock_in_player = true
+alvo = obj_player
+cristal_de_origem = noone
