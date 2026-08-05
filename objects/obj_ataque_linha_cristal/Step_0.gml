@@ -76,6 +76,7 @@ if (alcance - ultimo_espinho >= 32)
             "Boss",
             obj_ponto_fraco
         );
+            draw_sprite(spr_rachadura,0,fx,fy)
             global.Event_bus.emit("Bateu Parede",{})
             global.ponto_fraco_existe = true;
         }
@@ -100,7 +101,7 @@ if (alcance - ultimo_espinho >= 32)
     	escala += incremento
         image_xscale = escala
         image_yscale = escala
-        show_message(escala)
+
     }
     incremento+=.15
 }

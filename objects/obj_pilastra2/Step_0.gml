@@ -1,0 +1,18 @@
+/// @description Inserir descrição aqui
+// Você pode escrever seu código neste editor
+if (colidiu_pedra) {
+	image_angle = lerp(image_angle, 60, .2)
+}
+
+if (colidiu_boss) {
+	image_index = 1
+    if (!invocou) {
+        instance_create_layer(x + (sprite_width + sin(get_timer() / 10000) * 100) * -1,y - sprite_height / 2,"Boss", obj_particula)
+        repete++
+        if (repete == 15) {
+        	invocou = true
+        }
+    }
+    
+    
+}

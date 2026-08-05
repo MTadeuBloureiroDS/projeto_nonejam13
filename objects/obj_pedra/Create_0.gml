@@ -10,3 +10,5 @@ ativa_timer = function()
 
 global.Event_bus.subscribe("PODE TACAR PEDRA", ativa_timer)
 
+y_desenho = 0
+
