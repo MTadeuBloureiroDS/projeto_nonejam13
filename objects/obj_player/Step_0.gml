@@ -1,6 +1,8 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 //chamando o step do componente
+
+show_debug_message("HP PLAYER :" + string(hp.vida_atual))
 mv.step()
 inpts.step()
 dash.step()

@@ -3,36 +3,39 @@
 //========================================
 
 timer--;
-show_debug_message("--------------------------------");
-show_debug_message(string(alvo_x));
-show_debug_message(string(alvo_y));
-show_debug_message("--------------------------------");
-show_debug_message(string(obj_cristal_Perma.y));
-show_debug_message(string(obj_cristal_Perma.x));
 
 if (lock_in_player)
 {
-    alvo_x = obj_player.x - obj_player.mv.velh * 6;
-    alvo_y = obj_player.y - obj_player.mv.velv * 6;
+    alvo_x = obj_player.x - obj_player.mv.velh * 8;
+    alvo_y = obj_player.y - obj_player.mv.velv * 8;
+    if (pode_crescer) {
+        image_angle = point_direction(x, y, alvo_x, alvo_y);
+        image_xscale += 1;
+    } 
+    var comprimento = sprite_get_width(sprite_index) * image_xscale;
 
-    image_angle = point_direction(x, y, alvo_x, alvo_y);
+    // +8 pixels igual fizemos anteriormente
+    var fim_x = x + lengthdir_x(comprimento, image_angle);
+    var fim_y = y + lengthdir_y(comprimento, image_angle);
+    var _player = collision_line(x,y,fim_x,fim_y,obj_player,false,true)
+    if (_player) {
+        _player.hp.dano(1);
+        if (_player.inpts.max_speed == _player.inpts.max_speed_base && _player.hp.invuneravel_flag = false) {
+            _player.hp.invuneravel(game_get_speed(gamespeed_fps)*1.5)
+       }
+    }
+   
 
-    image_xscale += 0.5;
 }
 else
 {
-    show_debug_message("ALVO X: " + string(alvo_x));
-    show_debug_message("ALVO Y: " + string(alvo_y));
-    show_debug_message("MEU X: " + string(x));
-    show_debug_message("MEU Y: " + string(y));
     image_angle = point_direction(x, y, alvo_x, alvo_y);
     var ang = point_direction(x, y, alvo_x, alvo_y);
     
-    show_debug_message("ANGULO: " + string(ang));
-    
     image_angle = ang;
-
-    image_xscale += nivel/4;
+    if (pode_crescer) {
+    image_xscale += nivel;
+    }
 }
 
 //========================================
@@ -78,10 +81,12 @@ for (var i = 0; i < ds_list_size(lista); i++)
         continue;
 
     cristal.reflete_laser(nivel);
-
+    var _dist = point_distance(x,y,cristal.x,cristal.y)
+    image_xscale = _dist div sprite_get_width(sprite_index)
+    pode_crescer = false
     ds_list_destroy(lista);
-
-    instance_destroy();
+    
+    
     exit;
 }
 
@@ -103,10 +108,13 @@ if (alvo == Obj_Boss)
         true
     ))
     {
-        Obj_Boss.hp.dano(0.5 * nivel);
-
-        instance_destroy();
-        exit;
+        if (ataque_timer == 0) {
+        	Obj_Boss.hp.dano(0.5 * nivel);
+            ataque_timer = ataque_cooldown
+        }
+        ataque_timer--;
+        var _dist = point_distance(x,y,Obj_Boss.x,Obj_Boss.y)
+        image_xscale = _dist / sprite_get_width(sprite_index)
     }
 }
 
@@ -116,10 +124,10 @@ if (alvo == Obj_Boss)
 
 if (timer <= 0)
 {
-    image_xscale -= 5;
+    image_xscale -= 8;
 
     if (image_xscale <= 0)
     {
-        instance_destroy();
+        global.Event_bus.emit("acabou_laser",{})
     }
 }

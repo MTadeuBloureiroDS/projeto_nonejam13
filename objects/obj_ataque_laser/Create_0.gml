@@ -12,3 +12,18 @@ alvo_y = 0;
 cristal_de_origem = noone;
 
 image_xscale = 0;
+pode_crescer = true
+
+ataque_cooldown = 8
+
+ataque_timer = 0
+
+destroi_laser = function()
+{
+    global.Event_bus.emit("Atacou?",{})
+    with (obj_cristal_Perma) {
+    	usado = false
+    }
+    instance_destroy(obj_ataque_laser)
+}
+global.Event_bus.subscribe("acabou_laser",destroi_laser)

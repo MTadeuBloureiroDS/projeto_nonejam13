@@ -43,7 +43,6 @@ function BossMaestro2(_owner) constructor {
     
     step = function ()
     {
-        show_debug_message("Estado Atual: " + string(Estado_atual))
         //aqui a coisa fica boa, vamos criar a estrutura do switch de estados
         switch (Estado_atual) {
         	case "introducao":

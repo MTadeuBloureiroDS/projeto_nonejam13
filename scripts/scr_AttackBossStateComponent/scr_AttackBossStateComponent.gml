@@ -9,7 +9,8 @@ function AttackBossStateComponent( _owner) constructor {
            [
                //array que vai guardar todos os ataques da fase 1
                 AttackCrystalRelexComponent,
-                AttackCrystalCircleComponent
+                AttackCrystalCircleComponent,
+                AttackLaserComponent
            ],
            [
                //array que vai guardar todos os ataques da fase 2

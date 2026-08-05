@@ -13,10 +13,7 @@
     "name":"ataques",
     "path":"folders/Objetos/ataques.yy",
   },
-  "parentObjectId":{
-    "name":"Obj_Boss",
-    "path":"objects/Obj_Boss/Obj_Boss.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
