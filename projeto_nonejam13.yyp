@@ -101,6 +101,7 @@
     {"id":{"name":"sq_final_transformacao_FAIL","path":"sequences/sq_final_transformacao_FAIL/sq_final_transformacao_FAIL.yy",},},
     {"id":{"name":"sq_final_transformacao","path":"sequences/sq_final_transformacao/sq_final_transformacao.yy",},},
     {"id":{"name":"sq_transicao_entrar","path":"sequences/sq_transicao_entrar/sq_transicao_entrar.yy",},},
+    {"id":{"name":"sq_transicao_morreu","path":"sequences/sq_transicao_morreu/sq_transicao_morreu.yy",},},
     {"id":{"name":"sq_transicao_sair","path":"sequences/sq_transicao_sair/sq_transicao_sair.yy",},},
     {"id":{"name":"spr_boss_provisorio","path":"sprites/spr_boss_provisorio/spr_boss_provisorio.yy",},},
     {"id":{"name":"spr_chao","path":"sprites/spr_chao/spr_chao.yy",},},

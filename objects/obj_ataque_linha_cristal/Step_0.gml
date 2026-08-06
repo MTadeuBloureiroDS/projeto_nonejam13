@@ -1,8 +1,5 @@
 //primeiramente
 //setando o estado de seguir o player
-if (global.pause) {
-	exit;
-}
 
 if (pode_atacar == false) {
 	//mirando para o player
@@ -81,11 +78,10 @@ if (alcance - ultimo_espinho >= 32)
             "Boss",
             obj_ponto_fraco
         );
-            draw_sprite(spr_rachadura,0,fx,fy)
-            global.Event_bus.emit("Bateu Parede",{})
+            draw_sprite(spr_rachadura,0,fx,fy)   
             global.ponto_fraco_existe = true;
         }
-
+        global.Event_bus.emit("Bateu Parede",{})
         pode_atacar = false;
         exit;
     }

@@ -35,5 +35,7 @@ if (instance_exists(obj_cristal_final)) {
     }
 }
 
-
+if (hp.vida_atual <= 0) {
+	layer_sequence_create("Assets_1",0,0,sq_transicao_morreu)
+}
 show_debug_message("PLAYER DESTRUIDO: " + string(id) + " TOTAL DE PLAYERS: " + string(instance_number(obj_player)))
