@@ -22,6 +22,16 @@ function BossMaestro2(_owner) constructor {
     {
         trocar_estado("transicao", "especial1")
     });
+    global.Event_bus.subscribe("Vida abaixo 40%", 
+    function ()
+    {
+        trocar_estado("transicao", "especial2")
+    });
+    global.Event_bus.subscribe("Vida abaixo 20%", 
+    function ()
+    {
+        trocar_estado("transicao", "idle")
+    });
     global.Event_bus.subscribe("devolucao_introducao", 
     function()
     {
@@ -78,6 +88,14 @@ function BossMaestro2(_owner) constructor {
                     }
                 break;
             case "especial1":
+                     if (!flag) {
+                        flag = true
+                        global.Event_bus.emit("mensagem_especial",{
+                            fase : fase_atual
+                        })
+                    }
+                break;
+            case "especial2":
                      if (!flag) {
                         flag = true
                         global.Event_bus.emit("mensagem_especial",{
