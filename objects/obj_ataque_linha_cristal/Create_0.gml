@@ -21,5 +21,6 @@ ultimo_espinho = 0
 
 estado = estadosAtaque.MIRANDO
 
-escala = 1
-incremento = .1
+ponta_x = x;
+ponta_y = y;
+incremento = .25

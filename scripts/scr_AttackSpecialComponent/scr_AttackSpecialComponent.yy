@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_AttackSpecialComponent",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_AttackSpecialComponent",
+  "parent":{
+    "name":"AttackComponent",
+    "path":"folders/Scripts/components/BossComponents/AttackComponent.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

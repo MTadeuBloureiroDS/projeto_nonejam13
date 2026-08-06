@@ -14,8 +14,8 @@ seguir_alvo = function ()
     var _cam_y = y - _cam_H/2
     
     //impedindo que a camera mostre fora da room
-    _cam_x = clamp(_cam_x, 0, room_width - _cam_W)
-    _cam_y = clamp(_cam_y, 0, room_height - _cam_H)
+    _cam_x = clamp(_cam_x, -64, room_width - _cam_W + 64)
+    _cam_y = clamp(_cam_y, -64, room_height - _cam_H + 64)
     
      //definindo a posiç ão da camera
     camera_set_view_pos(view_camera[0],_cam_x,_cam_y)

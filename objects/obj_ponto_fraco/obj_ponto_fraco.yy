@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_ponto_fraco",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_dano","path":"objects/obj_dano/obj_dano.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_ponto_fraco",
   "overriddenProperties":[],
@@ -27,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_rachadura",
+    "path":"sprites/spr_rachadura/spr_rachadura.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

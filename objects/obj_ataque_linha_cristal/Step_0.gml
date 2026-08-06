@@ -1,6 +1,6 @@
 //primeiramente
 //setando o estado de seguir o player
-if (pode_atacar = false) {
+if (pode_atacar == false) {
 	//mirando para o player
     alvo_x = obj_player.x + obj_player.mv.velh * 8;
     alvo_y = obj_player.y + obj_player.mv.velv * 8;
@@ -11,37 +11,97 @@ if (pode_atacar = false) {
     if (timer_mira <= 0) {
     	pode_atacar = true
         timer_mira = tempo_mira
-        show_message("ACABOU")
     }
 }else {
-    
-    velocidade += 3
-    alcance += velocidade
-    fim_x = x + lengthdir_x(alcance,image_angle)
-    fim_y = y + lengthdir_y(alcance,image_angle)
-    
+// Cresce
+velocidade += 1;
+alcance += velocidade;
 
-    
-    if (alcance - ultimo_espinho >= 16) {
-    	ultimo_espinho += 16
-        var px = x + lengthdir_x(ultimo_espinho, image_angle)
-        var py = y+ lengthdir_y(ultimo_espinho, image_angle)
-        escala += incremento
+ponta_x = x + lengthdir_x(alcance, image_angle);
+ponta_y = y + lengthdir_y(alcance, image_angle);
+
+// A cada 32 pixels cria um espinho
+if (alcance - ultimo_espinho >= 32)
+{
+    ultimo_espinho += 24;
+
+    //-----------------------------------------
+    // Posição do espinho
+    //-----------------------------------------
+
+    var px = x + lengthdir_x(ultimo_espinho, image_angle);
+    var py = y + lengthdir_y(ultimo_espinho, image_angle);
+
+    //-----------------------------------------
+    // Bateu na parede?
+    //-----------------------------------------
+
+    var parede = instance_position(px, py, obj_chao);
+
+    if (parede != noone)
+    {
+        if (!global.ponto_fraco_existe)
+        {
+            var margem = 2;
+
+        var fx = px;
+        var fy = py;
         
-        var _espinho = instance_create_layer(px,py,"Boss",obj_cristal_especial)
-        _espinho.image_xscale = escala
-        _espinho.image_yscale = escala
+        var ang = image_angle mod 360;
         
-        incremento+=.001
-    }
-    with (obj_cristal_especial) {
-        if (place_meeting(x,y, obj_chao)) {
-            if (pode_contar = false) {
-                timer = tempo
-                pode_contar = true;
-            }
-            
+        if (ang >= 315 || ang < 45)
+        {
+            // Direita
+            fx += 25;
         }
-    } 
+        else if (ang >= 45 && ang < 135)
+        {
+            // cima
+            fy -= 25;
+        }
+        else if (ang >= 135 && ang < 225)
+        {
+            // Esquerda
+            fx -= 15;
+        }
+        else
+        {
+            // baixo
+            fy += 25;
+        }
+        
+        instance_create_layer(
+            fx,
+            fy,
+            "Boss",
+            obj_ponto_fraco
+        );
+            global.Event_bus.emit("Bateu Parede",{})
+            global.ponto_fraco_existe = true;
+        }
 
+        pode_atacar = false;
+        exit;
+    }
+
+    //-----------------------------------------
+    // Cria o espinho
+    //-----------------------------------------
+
+    
+    var espinho = instance_create_layer(
+        px,
+        py,
+        "Boss",
+        obj_cristal_especial
+    );
+    with (espinho) {
+        incremento += other.incremento
+    	escala += incremento
+        image_xscale = escala
+        image_yscale = escala
+        show_message(escala)
+    }
+    incremento+=.15
+}
 }

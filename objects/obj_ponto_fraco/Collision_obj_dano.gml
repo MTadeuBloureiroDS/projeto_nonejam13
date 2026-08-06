@@ -1,0 +1,1 @@
+global.Event_bus.emit("PODE TACAR PEDRA",{})
