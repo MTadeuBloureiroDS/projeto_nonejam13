@@ -1,3 +1,6 @@
+if (global.pause) {
+	exit;
+}
 if (hp.vida_atual <= 0) {
     for (var i = 0; i < ds_list_size(global.cristais); i++) {
     	if (global.cristais[| i] == id) {

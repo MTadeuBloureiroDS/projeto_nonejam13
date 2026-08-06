@@ -1,1 +1,0 @@
-draw_line(x,y,ponta_x,ponta_y)

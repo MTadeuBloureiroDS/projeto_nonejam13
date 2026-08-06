@@ -1,3 +1,7 @@
+if (global.pause) {
+	exit;
+}
+
 x = meu_pai.x + offset_x
 y = meu_pai.y + offset_y 
 
@@ -21,6 +25,6 @@ for (var i = 0; i < _qtd; i++) {
     }
 }
 
-global.Event_bus.subscribe("acabou_ataque", destroi)
 
+global.Event_bus.subscribe("acabou_ataque", destroi)
 ds_list_clear(lista_colisoes)

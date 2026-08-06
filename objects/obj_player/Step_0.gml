@@ -1,8 +1,10 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 //chamando o step do componente
+if (global.pause) {
+	exit;
+}
 
-show_debug_message("HP PLAYER :" + string(hp.vida_atual))
 if (!ta_cutscene) {
 	mv.step()
     inpts.step()
@@ -32,4 +34,6 @@ if (instance_exists(obj_cristal_final)) {
     	obj_cristal_final.image_yscale = lerp(obj_cristal_final.image_yscale, 1, .2)
     }
 }
-show_debug_message("FRAGMENTOS PEGOS:" + string(global.fragmestos_pegos))
+
+
+show_debug_message("PLAYER DESTRUIDO: " + string(id) + " TOTAL DE PLAYERS: " + string(instance_number(obj_player)))

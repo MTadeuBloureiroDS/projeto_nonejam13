@@ -1,4 +1,10 @@
+if (global.pause) {
+	exit;
+}
 //movimentando até o player
+if (global.pause) {
+	exit;
+}
 var _dir = point_direction(x,y,alvo_x,alvo_y)
 x += lengthdir_x(velocidade, _dir)
 y += lengthdir_y(velocidade,_dir)

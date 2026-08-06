@@ -1,3 +1,6 @@
+if (global.pause) {
+	exit;
+}
 if (posso_rodar) {
 	timer--;
     if (timer % 60 == 0) {

@@ -8,16 +8,7 @@ function AtaqueComponent(_owner, _duration_atk, _dano ) constructor
     ataquei = false
     instancia = noone
     //fazendo as funções de quando acabar e começar a atacar
-    comecei_atacar = function()
-    {
-        ataquei = true
-        instancia = instance_create_layer(owner.x,owner.y,"instances", obj_dano)
-        instancia.meu_pai = owner
-        instancia.dano = dano
-        instancia.minha_dir = owner.inpts.move_dir
-        timer_atk = 0
-    }
-    global.Event_bus.subscribe("ataquei", comecei_atacar)
+
     
     step = function()
     {
@@ -36,3 +27,5 @@ function AtaqueComponent(_owner, _duration_atk, _dano ) constructor
     }
     
 }
+global.ataque_existe = false
+global.pause = false

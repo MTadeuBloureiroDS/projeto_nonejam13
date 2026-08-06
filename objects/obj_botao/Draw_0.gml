@@ -16,6 +16,8 @@ if (position_meeting(mouse_x, mouse_y, id))
     	global.destino = destino
         if (texto == "Sair") {
         	game_end()
+        }else if (texto == "Voltar para Menu") {
+        	global.pause = falses
         }
         global.Event_bus.emit("pode mudar de room", {})
     }

@@ -1,3 +1,6 @@
+if (global.pause) {
+	exit;
+}
 rand = irandom_range(1,3)
 if (Obj_Boss.maestro.Estado_atual == "ataque") {
 	global.Event_bus.emit("Atacou?",{})

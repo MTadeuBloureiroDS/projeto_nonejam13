@@ -1,5 +1,8 @@
 if (libera_saida) {
-	global.destino = destino
+    
+	if (destino == rm_menu) {
+    	indo_pro_menu()
+    }
     global.Event_bus.emit("pode mudar de room", {})
     libera_saida = false
 }

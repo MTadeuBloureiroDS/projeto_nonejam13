@@ -28,7 +28,7 @@ estados_animacao = function(_valor)
                 shake_forca = shake_forca_inicial;
             break;
         case "particula":
-                repeat (25) {
+                repeat (8) {
                 	instance_create_depth(irandom_range(96, room_width - 96),irandom_range(-64, 16),100,obj_particula)
                 }
             

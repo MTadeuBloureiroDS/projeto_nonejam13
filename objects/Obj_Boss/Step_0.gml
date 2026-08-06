@@ -1,8 +1,7 @@
-//
+if (global.pause) {
+	exit;
+}
 
-show_debug_message("HP BOSS :" + string(hp.vida_atual))
-show_debug_message("ESTADO BOSS :" + string(maestro.Estado_atual))
-show_debug_message("PACIFISTA COUNT:" + string(global.pacifista))
 if (!ta_cutscene) {
     maestro.step()
     introduc.step()
@@ -18,6 +17,7 @@ if (hp.vida_atual <= hp.max_health * .75 && hp.vida_atual > hp.max_health * .40 
 }else if (hp.vida_atual <= hp.max_health * .40 && !pode_valida_40) {
 	global.Event_bus.emit("Vida abaixo 40%",{})
     pode_valida_40 = true
+    show_message("HAHAHAHA")
 }else if (hp.vida_atual <= hp.max_health * .20 && !pode_valida_20) {
 	global.Event_bus.emit("Vida abaixo 20%",{})
     pode_valida_20 = true

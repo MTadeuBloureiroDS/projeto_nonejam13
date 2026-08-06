@@ -1,5 +1,8 @@
 //primeiramente
 //setando o estado de seguir o player
+if (global.pause) {
+	exit;
+}
 
 if (pode_atacar == false) {
 	//mirando para o player

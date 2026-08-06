@@ -1,7 +1,9 @@
 //========================================
 // Atualização do laser
 //========================================
-
+if (global.pause) {
+	exit;
+}
 timer--;
 
 if (Obj_Boss.maestro.Estado_atual == "especial" || !instance_exists(Obj_Boss)) {

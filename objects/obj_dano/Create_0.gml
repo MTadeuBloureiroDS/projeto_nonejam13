@@ -1,4 +1,7 @@
 
+if (global.pause) {
+	exit;
+}
 lista_colisoes = ds_list_create()
 lista_atacados = ds_list_create()
 dano = noone
@@ -8,6 +11,7 @@ destroi = function()
 {
     instance_destroy(id)
 }
+
 
 minha_dir = meu_pai.inpts.move_dir
 look_dir = [0,0]

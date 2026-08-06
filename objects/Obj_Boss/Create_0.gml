@@ -1,3 +1,6 @@
+if (global.pause) {
+	exit;
+}
 
 hp = new HearthComponent(self,1000)
 maestro = new BossMaestro2(self)

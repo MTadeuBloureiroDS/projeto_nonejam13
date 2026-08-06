@@ -98,9 +98,20 @@ function player_vira_pedra()
 
 
 
-function mata_player()
+function indo_pro_menu()
 {
-    if (instance_exists(obj_player)) {
-    	instance_destroy(obj_player)
-    }
+    instance_destroy(obj_gerenciador_finais)
+    instance_destroy(obj_gerenciador_final_pilastra)
+    instance_destroy(obj_transicoes)
+    instance_destroy(obj_saida)
+    instance_destroy(obj_camera)
+    instance_destroy(obj_player)
+    layer_sequence_destroy(sq_final_corrupcao_1)
+    layer_sequence_destroy(sq_final_pacifista)
+    layer_sequence_destroy(sq_final_soterrado)
+    layer_sequence_destroy(sq_final_soterrado_pt2)
+    layer_sequence_destroy(sq_final_transformacao)
+    layer_sequence_destroy(sq_final_transformacao_FAIL)
+    
+    game_restart()
 }
