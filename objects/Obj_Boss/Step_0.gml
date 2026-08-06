@@ -1,6 +1,4 @@
-if (global.pause) {
-	exit;
-}
+
 
 if (!ta_cutscene) {
     maestro.step()

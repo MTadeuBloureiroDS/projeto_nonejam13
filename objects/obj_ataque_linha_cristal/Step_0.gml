@@ -46,7 +46,7 @@ if (alcance - ultimo_espinho >= 32)
         {
             var margem = 2;
 
-        var fx = px;
+        var fx = px;   
         var fy = py;
         
         var ang = image_angle mod 360;

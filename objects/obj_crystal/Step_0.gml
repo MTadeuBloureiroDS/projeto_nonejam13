@@ -1,6 +1,4 @@
-if (global.pause) {
-	exit;
-}
+
 //movimentando até o player
 if (global.pause) {
 	exit;

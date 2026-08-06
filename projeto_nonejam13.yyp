@@ -49,7 +49,6 @@
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
     {"id":{"name":"obj_camera","path":"objects/obj_camera/obj_camera.yy",},},
     {"id":{"name":"obj_chao","path":"objects/obj_chao/obj_chao.yy",},},
-    {"id":{"name":"obj_controlador_pause","path":"objects/obj_controlador_pause/obj_controlador_pause.yy",},},
     {"id":{"name":"obj_cristal_circulo","path":"objects/obj_cristal_circulo/obj_cristal_circulo.yy",},},
     {"id":{"name":"obj_cristal_especial","path":"objects/obj_cristal_especial/obj_cristal_especial.yy",},},
     {"id":{"name":"obj_cristal_final","path":"objects/obj_cristal_final/obj_cristal_final.yy",},},

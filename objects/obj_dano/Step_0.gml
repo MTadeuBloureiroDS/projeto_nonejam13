@@ -1,6 +1,3 @@
-if (global.pause) {
-	exit;
-}
 
 x = meu_pai.x + offset_x
 y = meu_pai.y + offset_y 

@@ -1,9 +1,6 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 //chamando o step do componente
-if (global.pause) {
-	exit;
-}
 
 if (!ta_cutscene) {
 	mv.step()

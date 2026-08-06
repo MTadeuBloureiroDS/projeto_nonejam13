@@ -1,7 +1,4 @@
 
-if (global.pause) {
-	exit;
-}
 lista_colisoes = ds_list_create()
 lista_atacados = ds_list_create()
 dano = noone

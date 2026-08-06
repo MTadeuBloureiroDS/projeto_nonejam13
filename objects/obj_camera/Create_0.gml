@@ -1,6 +1,4 @@
-if (global.pause) {
-	exit;
-}
+
 alvo = obj_player
 //função de seguir alvo padrão
 seguir_alvo = function ()
