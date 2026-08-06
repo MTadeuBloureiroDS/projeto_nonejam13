@@ -17,6 +17,11 @@ function BossMaestro2(_owner) constructor {
     
     
     //campo dos subscribes:
+    global.Event_bus.subscribe("Vida abaixo 75%", 
+    function ()
+    {
+        trocar_estado("transicao", "especial1")
+    });
     global.Event_bus.subscribe("devolucao_introducao", 
     function()
     {
@@ -68,6 +73,14 @@ function BossMaestro2(_owner) constructor {
                      if (!flag) {
                         flag = true
                         global.Event_bus.emit("mensagem_ataque",{
+                            fase : fase_atual
+                        })
+                    }
+                break;
+            case "especial1":
+                     if (!flag) {
+                        flag = true
+                        global.Event_bus.emit("mensagem_especial",{
                             fase : fase_atual
                         })
                     }

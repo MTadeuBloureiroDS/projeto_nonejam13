@@ -7,3 +7,10 @@ inpts = new InputsPlayerComponent(self, 8)
 dash = new DashComponent(self, inpts.max_speed)
 hp = new HearthComponent(self, 6)
 atk = new AtaqueComponent(self, game_get_speed(gamespeed_fps) /4, 12)
+ta_cutscene = false
+ta_cutscene_func = function()
+{
+    ta_cutscene = true
+}
+global.Event_bus.subscribe("PODE TACAR PEDRA", ta_cutscene_func)
+global.Event_bus.subscribe("PODE TACAR PEDRA2", ta_cutscene_func)

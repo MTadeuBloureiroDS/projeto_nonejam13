@@ -5,3 +5,10 @@ introduc = new IntroductionStateComponent(self, game_get_speed(gamespeed_fps) * 
 idle = new IdleStateComponent(self, game_get_speed(gamespeed_fps),25)
 tranc = new TransitionStateComponent(self, game_get_speed(gamespeed_fps))
 atk = new AttackBossStateComponent(self)
+ta_cutscene = false
+ta_cutscene_func = function()
+{
+    ta_cutscene = true
+}
+global.Event_bus.subscribe("PODE TACAR PEDRA", ta_cutscene_func)
+global.Event_bus.subscribe("PODE TACAR PEDRA2", ta_cutscene_func)

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_AttackSpecialComponent",
   "parent":{
-    "name":"AttackComponent",
-    "path":"folders/Scripts/components/BossComponents/AttackComponent.yy",
+    "name":"BossComponents",
+    "path":"folders/Scripts/components/BossComponents.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
