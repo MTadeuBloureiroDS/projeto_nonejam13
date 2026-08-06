@@ -56,18 +56,6 @@ reflete_laser = function(_nivel)
         dx = Obj_Boss.x;
         dy = Obj_Boss.y;
     }
-    
-    
-    show_debug_message("==========");
-
-    if (proximo == noone)
-    {
-        show_debug_message("Destino: BOSS");
-    }
-    else
-    {
-        show_debug_message("Destino: " + string(proximo.id));
-    }
     with (novo)
     {
         lock_in_player = false;

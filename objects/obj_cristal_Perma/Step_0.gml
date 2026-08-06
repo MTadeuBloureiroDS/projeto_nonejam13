@@ -9,7 +9,6 @@ if (hp.vida_atual <= 0) {
 }
 show_debug_message(ds_list_size(global.cristais))
 if (ds_list_size(global.cristais) > limite) {
-    show_message("TA MAIOR")
     var _velho = global.cristais[| 0]
     instance_destroy(_velho)
     ds_list_delete(global.cristais, 0)
