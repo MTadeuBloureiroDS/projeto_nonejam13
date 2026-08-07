@@ -14,7 +14,7 @@ alvo_y = 0
 alcance = 0
 
 pode_atacar = false
-tempo_mira = game_get_speed(gamespeed_fps)*3
+tempo_mira = game_get_speed(gamespeed_fps)*5
 timer_mira = tempo_mira
 
 ultimo_espinho = 0

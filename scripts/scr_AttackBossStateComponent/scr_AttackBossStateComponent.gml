@@ -49,7 +49,7 @@ function AttackBossStateComponent( _owner) constructor {
     
     executa_ataque = function()
     {
-        if (pode_atacar) {
+        if (pode_atacar && (Obj_Boss.maestro.Estado_atual != "especial" || Obj_Boss.maestro.Estado_atual != "especial2")) {
             ataque_atual(owner);
             pode_atacar = false
         }

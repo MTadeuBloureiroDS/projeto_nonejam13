@@ -11,5 +11,8 @@ if (!ta_cutscene) {
     hp.step()
     
     mv.set_speed(inpts.set_inputs())
+}else {
+	velh = 0
+    velv = 0
 }
 

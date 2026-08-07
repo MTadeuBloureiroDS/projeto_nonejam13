@@ -4,6 +4,10 @@
 
 timer--;
 
+if (Obj_Boss.maestro.Estado_atual == "especial") {
+    instance_destroy(id)
+}
+
 if (lock_in_player)
 {
     alvo_x = obj_player.x - obj_player.mv.velh * 8;

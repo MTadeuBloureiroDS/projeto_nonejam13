@@ -5,6 +5,8 @@ introduc = new IntroductionStateComponent(self, game_get_speed(gamespeed_fps) * 
 idle = new IdleStateComponent(self, game_get_speed(gamespeed_fps),25)
 tranc = new TransitionStateComponent(self, game_get_speed(gamespeed_fps))
 atk = new AttackBossStateComponent(self)
+spc = new scr_AttackSpecialComponent(self)
+spc2 = new scr_AttackSpecial2Component(self)
 ta_cutscene = false
 ta_cutscene_func = function()
 {

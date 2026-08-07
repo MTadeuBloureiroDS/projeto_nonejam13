@@ -20,7 +20,9 @@ ataque_timer = 0
 
 destroi_laser = function()
 {
-    global.Event_bus.emit("Atacou?",{})
+    if (Obj_Boss.maestro.Estado_atual == "ataque") {
+    	global.Event_bus.emit("Atacou?",{})
+    }
     with (obj_cristal_Perma) {
     	usado = false
     }

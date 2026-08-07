@@ -1,7 +1,9 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
+if (Obj_Boss.maestro.Estado_atual == "ataque") {
+	global.Event_bus.emit("Atacou?",{})
+}
 
-global.Event_bus.emit("Atacou?",{})
 
 raio = 0;
 velocidade = 3;

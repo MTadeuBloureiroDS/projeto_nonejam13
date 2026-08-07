@@ -98,7 +98,7 @@ function BossMaestro2(_owner) constructor {
             case "especial2":
                      if (!flag) {
                         flag = true
-                        global.Event_bus.emit("mensagem_especial",{
+                        global.Event_bus.emit("mensagem_especial2",{
                             fase : fase_atual
                         })
                     }

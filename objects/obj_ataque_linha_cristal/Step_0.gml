@@ -7,6 +7,7 @@ if (pode_atacar == false) {
     var _dir = point_direction(x,y,alvo_x,alvo_y)
     image_angle = _dir
     show_debug_message(timer_mira)
+    Obj_Boss.maestro.Estado_atual = "especial1"
     timer_mira--;
     if (timer_mira <= 0) {
     	pode_atacar = true

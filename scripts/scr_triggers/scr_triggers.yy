@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_triggers",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_triggers",
+  "parent":{
+    "name":"globais",
+    "path":"folders/Scripts/globais.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -20,3 +20,10 @@ seguir_alvo = function ()
      //definindo a posiç ão da camera
     camera_set_view_pos(view_camera[0],_cam_x,_cam_y)
 }
+
+alvo_pro_boss = function()
+{
+    alvo = Obj_Boss
+}
+global.Event_bus.subscribe("PODE TACAR PEDRA", alvo_pro_boss)
+global.Event_bus.subscribe("PODE TACAR PEDRA2",alvo_pro_boss)

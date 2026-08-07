@@ -1,5 +1,8 @@
 
-global.Event_bus.emit("Atacou?",{})
+if (Obj_Boss.maestro.Estado_atual == "ataque") {
+	global.Event_bus.emit("Atacou?",{})
+}
+
 limite = 3;
 ds_list_add(global.cristais, id);
 usado = false;

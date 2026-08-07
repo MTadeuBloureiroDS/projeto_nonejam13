@@ -3,8 +3,8 @@
 if (pode_contar) {
 	timer--;
     if (timer <= 0) {
+        global.Event_bus.emit("devolucao_introducao",{})
     	instance_destroy(obj_cristal_especial)
         instance_destroy(obj_ataque_linha_cristal)
-        global.Event_bus.emit("atacou?",{})
     }
 }

@@ -1,5 +1,8 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
+if (Obj_Boss.maestro.Estado_atual == "especial") {
+    	instance_destroy(id)
+}
 raio += velocidade
 
 espessura = min(
