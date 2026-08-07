@@ -2,11 +2,13 @@
 // Você pode escrever seu código neste editor
 
 //chamando os components
+destino_x = 0
+destino_y = 0
 mv = new SetSpeedComponent(self, .15, obj_chao)
 inpts = new InputsPlayerComponent(self, 8)
 dash = new DashComponent(self, inpts.max_speed)
 hp = new HearthComponent(self, 6)
-atk = new AtaqueComponent(self, game_get_speed(gamespeed_fps) /4, 12)
+atk = new AtaqueComponent(self, game_get_speed(gamespeed_fps) /4, 500)
 ta_cutscene = false
 ta_cutscene_func = function()
 {

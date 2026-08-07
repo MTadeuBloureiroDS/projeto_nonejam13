@@ -16,3 +16,20 @@ if (!ta_cutscene) {
     mv.velv = 0
 }
 
+if (instance_exists(obj_cristal_final)) {
+	if (point_distance(x,y,obj_cristal_final.x, obj_cristal_final.y)<= 64) {
+    	obj_cristal_final.image_index = 1
+    	obj_cristal_final.image_xscale = lerp(obj_cristal_final.image_xscale, 1.15, .2)
+    	obj_cristal_final.image_yscale = lerp(obj_cristal_final.image_yscale, 1.15, .2)
+        
+        if (keyboard_check_released(ord("E"))) {
+            instance_destroy(obj_cristal_final.id)
+        }
+        
+    }else {
+    	obj_cristal_final.image_index = 0
+        obj_cristal_final.image_xscale = lerp(obj_cristal_final.image_xscale, 1, .2)
+    	obj_cristal_final.image_yscale = lerp(obj_cristal_final.image_yscale, 1, .2)
+    }
+}
+show_debug_message("FRAGMENTOS PEGOS:" + string(global.fragmestos_pegos))

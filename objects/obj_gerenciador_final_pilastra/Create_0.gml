@@ -10,6 +10,8 @@ shake_duracao = 0;
 shake_forca = 0;
 shake_forca_inicial = 0;
 
+pode_mover = false
+
 estados_animacao = function(_valor)
 {
     switch (_valor.valor) {
@@ -49,6 +51,21 @@ estados_animacao = function(_valor)
                 show_message("AGORA VOCE TEM A CAMERA")
                 obj_camera.alvo = obj_player
             break;
+        case "boss_morre":
+                show_message("O BOSS MORREU")
+                instance_destroy(Obj_Boss)
+                obj_camera.alvo = obj_cristal_final
+            break;
+        case "tirando_move":
+                obj_player.ta_cutscene = true
+                Obj_Boss.ta_cutscene = true
+            break;
+        case "transformacao":
+            obj_player.sprite_index = spr_boss_provisorio
+            break;
+        case "player_centro":
+                pode_mover = true
+            break;
     }
 }
 global.Event_bus.subscribe("camera_para_boss", estados_animacao)
@@ -58,3 +75,7 @@ global.Event_bus.subscribe("muda_room", estados_animacao)
 global.Event_bus.subscribe("dando_movimento_player", estados_animacao)
 global.Event_bus.subscribe("abrindo_porta", estados_animacao)
 global.Event_bus.subscribe("camera_pro_player", estados_animacao)
+global.Event_bus.subscribe("boss_morre", estados_animacao)
+global.Event_bus.subscribe("tirando_movimento", estados_animacao)
+global.Event_bus.subscribe("player_pro_centro", estados_animacao)
+global.Event_bus.subscribe("transformando", estados_animacao)

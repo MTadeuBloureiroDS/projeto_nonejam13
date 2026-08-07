@@ -1,4 +1,4 @@
-
+rand = irandom_range(1,3)
 if (Obj_Boss.maestro.Estado_atual == "ataque") {
 	global.Event_bus.emit("Atacou?",{})
 }
@@ -54,6 +54,33 @@ reflete_laser = function(_nivel)
         dy = destino.y;
     }
     else
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     {
         inst = Obj_Boss;
         dx = Obj_Boss.x;

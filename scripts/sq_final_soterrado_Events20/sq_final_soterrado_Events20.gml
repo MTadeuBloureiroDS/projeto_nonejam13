@@ -53,3 +53,36 @@ function camera_vai_pro_player()
         valor : "camera_player"
     })
 }
+
+function boss_morrendo()
+{
+    global.Event_bus.emit("boss_morre", {
+        valor : "boss_morre"
+    })
+}
+
+
+
+function tirando_movimento_de_ambos()
+{
+    global.Event_bus.emit("tirando_movimento", {
+        valor : "tirando_move"
+    })
+}
+
+
+
+function movendo_player_para_centro()
+{
+    global.Event_bus.emit("player_pro_centro", {
+        valor : "player_centro"
+    })
+}
+
+
+function transformacao()
+{
+    global.Event_bus.emit("transformando", {
+        valor : "transformacao"
+    })
+}

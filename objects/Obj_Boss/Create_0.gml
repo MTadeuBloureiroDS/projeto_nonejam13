@@ -17,3 +17,4 @@ global.Event_bus.subscribe("PODE TACAR PEDRA2", ta_cutscene_func)
 pode_valida_70 = false
 pode_valida_40 = false
 pode_valida_20 = false
+pode_valida_0 = false

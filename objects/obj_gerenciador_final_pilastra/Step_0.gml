@@ -31,3 +31,13 @@ if (shake_ativo)
         shake_forca = 0;
     }
 }
+
+if (pode_mover) {
+	obj_player.x = lerp(obj_player.x,obj_player.destino_x,.2)
+	obj_player.y = lerp(obj_player.y,obj_player.destino_y,.2)
+    if (point_distance(obj_player.x, obj_player.y, obj_player.destino_x,obj_player.destino_y) <=8) {
+        obj_player.x = obj_player.destino_x
+        obj_player.y = obj_player.destino_y
+    	pode_mover = false
+    }
+}
