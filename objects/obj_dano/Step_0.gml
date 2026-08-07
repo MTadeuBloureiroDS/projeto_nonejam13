@@ -14,8 +14,10 @@ for (var i = 0; i < _qtd; i++) {
         if (_outro != meu_pai) {
         	ds_list_add(lista_atacados,_outro)
             _outro.hp.dano(dano)
+            //if (Obj_Boss.maestro.Estado_atual == "introducao") {
+                //global.Event_bus.emit("devolucao_idle",{})
+            //}
         }
-    	
     }
 }
 

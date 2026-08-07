@@ -26,7 +26,7 @@ estados_animacao = function(_valor)
             break;
         case "particula":
                 repeat (25) {
-                	instance_create_depth(irandom_range(96, room_width - 96),-32,100,obj_particula)
+                	instance_create_depth(irandom_range(96, room_width - 96),irandom_range(-64, 16),100,obj_particula)
                 }
             
             break;
