@@ -24,3 +24,4 @@ estado = estadosAtaque.MIRANDO
 ponta_x = x;
 ponta_y = y;
 incremento = .25
+atirou = false

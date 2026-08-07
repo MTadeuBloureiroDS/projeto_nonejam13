@@ -21,3 +21,10 @@ if (hp.vida_atual <= hp.max_health * .75 && hp.vida_atual > hp.max_health * .40 
 	global.Event_bus.emit("Vida abaixo 20%",{})
     pode_valida_20 = true
 }
+
+show_debug_message("PILASTRAS" + string(global.Pilastras_Quebradas))
+if (global.Pilastras_Quebradas == 2) {
+    ta_cutscene = true
+    obj_player.ta_cutscene = true
+
+}

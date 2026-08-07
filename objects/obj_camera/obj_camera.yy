@@ -9,8 +9,8 @@
   "name":"obj_camera",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"gerenciadores",
+    "path":"folders/Objetos/gerenciadores.yy",
   },
   "parentObjectId":null,
   "persistent":false,

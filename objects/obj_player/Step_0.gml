@@ -12,7 +12,7 @@ if (!ta_cutscene) {
     
     mv.set_speed(inpts.set_inputs())
 }else {
-	velh = 0
-    velv = 0
+    mv.velh = 0
+    mv.velv = 0
 }
 

@@ -4,8 +4,11 @@ function scr_AttackSpecial2Component(_owner) constructor{
     //criando o ataque especial
     criar_ataque = function()
     {
-        show_message("AAAAA")
-        instance_create_layer(owner.x,owner.y, "Boss", obj_ataque_linha_cristal)
+        if (!global.criou_especial) {
+            show_message("AAAAA")
+            instance_create_layer(owner.x,owner.y, "Boss", obj_ataque_linha_cristal)
+            global.criou_especial = true
+        }
     }
     global.Event_bus.subscribe("mensagem_especial2",criar_ataque)
 

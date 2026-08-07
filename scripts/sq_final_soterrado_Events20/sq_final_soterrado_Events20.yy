@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sq_final_soterrado_Events20",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sq_final_soterrado_Events20",
+  "parent":{
+    "name":"projeto_nonejam13",
+    "path":"projeto_nonejam13.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

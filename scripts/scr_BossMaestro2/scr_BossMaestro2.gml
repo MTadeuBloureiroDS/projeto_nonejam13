@@ -20,7 +20,7 @@ function BossMaestro2(_owner) constructor {
     global.Event_bus.subscribe("Vida abaixo 75%", 
     function ()
     {
-        trocar_estado("transicao", "especial1")
+        trocar_estado("especial1", "")
     });
     global.Event_bus.subscribe("Vida abaixo 40%", 
     function ()

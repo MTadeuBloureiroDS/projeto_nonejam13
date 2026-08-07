@@ -1,5 +1,6 @@
 //primeiramente
 //setando o estado de seguir o player
+
 if (pode_atacar == false) {
 	//mirando para o player
     alvo_x = obj_player.x + obj_player.mv.velh * 8;
