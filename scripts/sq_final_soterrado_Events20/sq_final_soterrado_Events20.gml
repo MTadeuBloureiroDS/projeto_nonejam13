@@ -95,3 +95,12 @@ function player_vira_pedra()
         valor : "vira_pedra"
     })
 }
+
+
+
+function mata_player()
+{
+    if (instance_exists(obj_player)) {
+    	instance_destroy(obj_player)
+    }
+}

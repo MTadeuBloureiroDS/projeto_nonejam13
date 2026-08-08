@@ -110,3 +110,5 @@ function BossMaestro2(_owner) constructor {
     }
     
 }
+
+global.destino = 0

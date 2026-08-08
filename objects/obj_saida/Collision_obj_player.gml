@@ -1,3 +1,5 @@
 if (libera_saida) {
-	show_message("VOCE TERMINOU O JOGO")
+	global.destino = destino
+    global.Event_bus.emit("pode mudar de room", {})
+    libera_saida = false
 }

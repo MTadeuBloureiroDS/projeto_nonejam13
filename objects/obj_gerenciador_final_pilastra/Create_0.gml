@@ -75,6 +75,7 @@ estados_animacao = function(_valor)
             break;
     }
 }
+
 global.Event_bus.subscribe("camera_para_boss", estados_animacao)
 global.Event_bus.subscribe("tremendo_tela", estados_animacao)
 global.Event_bus.subscribe("Invoca_particula", estados_animacao)
@@ -87,3 +88,19 @@ global.Event_bus.subscribe("tirando_movimento", estados_animacao)
 global.Event_bus.subscribe("player_pro_centro", estados_animacao)
 global.Event_bus.subscribe("transformando", estados_animacao)
 global.Event_bus.subscribe("vira_pedra", estados_animacao)
+
+limpar_eventos = function()
+{
+    global.Event_bus.unsubscribe("camera_para_boss", estados_animacao);
+    global.Event_bus.unsubscribe("tremendo_tela", estados_animacao);
+    global.Event_bus.unsubscribe("Invoca_particula", estados_animacao);
+    global.Event_bus.unsubscribe("muda_room", estados_animacao);
+    global.Event_bus.unsubscribe("dando_movimento_player", estados_animacao);
+    global.Event_bus.unsubscribe("abrindo_porta", estados_animacao);
+    global.Event_bus.unsubscribe("camera_pro_player", estados_animacao);
+    global.Event_bus.unsubscribe("boss_morre", estados_animacao);
+    global.Event_bus.unsubscribe("tirando_movimento", estados_animacao);
+    global.Event_bus.unsubscribe("player_pro_centro", estados_animacao);
+    global.Event_bus.unsubscribe("transformando", estados_animacao);
+    global.Event_bus.unsubscribe("vira_pedra", estados_animacao);
+};
