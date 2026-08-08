@@ -86,3 +86,12 @@ function transformacao()
         valor : "transformacao"
     })
 }
+
+
+
+function player_vira_pedra()
+{
+    global.Event_bus.emit("vira_pedra", {
+        valor : "vira_pedra"
+    })
+}

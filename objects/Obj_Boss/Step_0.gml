@@ -2,6 +2,7 @@
 
 show_debug_message("HP BOSS :" + string(hp.vida_atual))
 show_debug_message("ESTADO BOSS :" + string(maestro.Estado_atual))
+show_debug_message("PACIFISTA COUNT:" + string(global.pacifista))
 if (!ta_cutscene) {
     maestro.step()
     introduc.step()
@@ -33,4 +34,13 @@ show_debug_message("PILASTRAS" + string(global.Pilastras_Quebradas))
 if (global.Pilastras_Quebradas == 2) {
     ta_cutscene = true
     obj_player.ta_cutscene = true
+}
+
+if (hp.vida_atual == hp.max_health) {
+	global.pacifista--;
+    if (global.pacifista <= 0 && global.pacifista_flag == true) {
+    	global.pacifista = 0
+        global.Event_bus.emit("PACIFISTA",{})
+        global.pacifista_flag = false
+    }
 }

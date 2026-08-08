@@ -11,6 +11,7 @@ shake_forca = 0;
 shake_forca_inicial = 0;
 
 pode_mover = false
+alvo = Obj_Boss
 
 estados_animacao = function(_valor)
 {
@@ -55,16 +56,22 @@ estados_animacao = function(_valor)
                 show_message("O BOSS MORREU")
                 instance_destroy(Obj_Boss)
                 obj_camera.alvo = obj_cristal_final
+                alvo = obj_cristal_final
             break;
         case "tirando_move":
                 obj_player.ta_cutscene = true
-                Obj_Boss.ta_cutscene = true
+            if (instance_exists(Obj_Boss)) {
+            	Obj_Boss.ta_cutscene = true
+            }
             break;
         case "transformacao":
-            obj_player.sprite_index = spr_boss_provisorio
+                obj_player.sprite_index = spr_boss_provisorio
             break;
         case "player_centro":
                 pode_mover = true
+            break;
+        case "vira_pedra":
+                obj_player.sprite_index = spr_player_pedra
             break;
     }
 }
@@ -79,3 +86,4 @@ global.Event_bus.subscribe("boss_morre", estados_animacao)
 global.Event_bus.subscribe("tirando_movimento", estados_animacao)
 global.Event_bus.subscribe("player_pro_centro", estados_animacao)
 global.Event_bus.subscribe("transformando", estados_animacao)
+global.Event_bus.subscribe("vira_pedra", estados_animacao)

@@ -25,8 +25,12 @@ function IntroductionStateComponent(_owner, _tempo_introduc) constructor {
                 global.Event_bus.emit("devolucao_introducao", {})
                 pode_rodar = false
                 timer_introduc = tempo_introduc
+                global.pacifista_flag = true;
+                global.pacifista = game_get_speed(gamespeed_fps) * 20
             }
         }
     }
     
 }
+global.pacifista = 0
+global.pacifista_flag = false

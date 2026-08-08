@@ -1,4 +1,4 @@
-if (!pode_desenhar) {
+if (!pode_desenhar && instance_exists(Obj_Boss)) {
     global.Pilastras_Quebradas++;
     if (Obj_Boss.hp.vida_atual <= Obj_Boss.hp.max_health * .75 && Obj_Boss.hp.vida_atual > Obj_Boss.hp.max_health * .40) {
         global.Event_bus.emit("PODE TACAR PEDRA",{})

@@ -4,10 +4,18 @@
 
 timer--;
 
-if (Obj_Boss.maestro.Estado_atual == "especial") {
+if (Obj_Boss.maestro.Estado_atual == "especial" || !instance_exists(Obj_Boss)) {
     instance_destroy(id)
 }
 
+if (!instance_exists(Obj_Boss)) {
+	instance_destroy()
+}
+if (instance_exists(Obj_Boss)) {
+	if (Obj_Boss.hp.vida_atual <= 0) {
+    	instance_destroy()
+    }
+}
 if (lock_in_player)
 {
     alvo_x = obj_player.x - obj_player.mv.velh * 8;
