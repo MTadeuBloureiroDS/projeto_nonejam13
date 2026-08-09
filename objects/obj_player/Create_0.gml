@@ -1,6 +1,16 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 //chamando os components
+
+sprites = [
+    [spr_player_idle_direita,spr_player_idle_cima,spr_player_idle_esquerda, spr_player_idle_baixo],
+    [spr_player_run_direita,spr_player_run_cima,spr_player_run_esquerda, spr_player_run_baixo],
+    [spr_player_ataque_direita,spr_player_ataque_cima,spr_player_ataque_esquerda, spr_player_ataque_baixo],
+    [spr_player_dodge_direita,spr_player_dodge_cima,spr_player_dodge_esquerda, spr_player_dodge_baixo]
+]
+
+estado = 0
+face = 0
 destino_x = 0
 destino_y = 0
 mv = new SetSpeedComponent(self, .15, obj_chao)

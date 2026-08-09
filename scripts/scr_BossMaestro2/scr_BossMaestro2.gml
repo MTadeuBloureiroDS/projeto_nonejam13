@@ -61,18 +61,24 @@ function BossMaestro2(_owner) constructor {
         //aqui a coisa fica boa, vamos criar a estrutura do switch de estados
         switch (Estado_atual) {
         	case "introducao":
+                    owner.sprite_index = spr_boss_idle
+                    owner.image_speed = 1
                     if (!flag) {
                         flag = true
                         global.Event_bus.emit("mensagem_introducao",{})
                     }
                 break;
             case "idle":
+                    owner.sprite_index = spr_boss_idle
+                    owner.image_speed = 1
                     if (!flag) {
                     	flag = true
                         global.Event_bus.emit("mensagem_idle",{})
                     }
                 break;
             case "transicao":
+                    owner.sprite_index = spr_boss_idle
+                    owner.image_speed = 1
                      if (!flag) {
                         flag = true
                         global.Event_bus.emit("mensagem_transicao",{

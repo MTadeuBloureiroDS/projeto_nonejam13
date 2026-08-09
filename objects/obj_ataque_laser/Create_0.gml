@@ -1,3 +1,4 @@
+
 nivel = 1;
 
 timer = game_get_speed(gamespeed_fps) * 5;
@@ -17,6 +18,8 @@ pode_crescer = true
 ataque_cooldown = 8
 
 ataque_timer = 0
+pode_rodar = false
+ Obj_Boss.image_speed = 1
 
 destroi_laser = function()
 {

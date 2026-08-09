@@ -42,3 +42,15 @@ if (hp.vida_atual == hp.max_health) {
         global.pacifista_flag = false
     }
 }
+
+
+if (sprite_index == spr_boss_morte) {
+        if (Obj_Boss.image_index >= Obj_Boss.image_number-1) {
+        Obj_Boss.image_speed = 0
+        Obj_Boss.image_index= Obj_Boss.image_number -1
+        instance_destroy(id)
+        obj_camera.alvo = obj_cristal_final
+        
+        alvo = obj_cristal_final
+    }
+}

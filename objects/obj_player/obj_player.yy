@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_player",
-    "path":"sprites/spr_player/spr_player.yy",
+    "name":"spr_player_idle_cima",
+    "path":"sprites/spr_player_idle_cima/spr_player_idle_cima.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_player_idle_baixo",
+    "path":"sprites/spr_player_idle_baixo/spr_player_idle_baixo.yy",
+  },
   "visible":true,
 }

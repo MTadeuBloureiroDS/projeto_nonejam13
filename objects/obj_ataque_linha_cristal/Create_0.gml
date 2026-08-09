@@ -4,7 +4,11 @@ enum estadosAtaque
     MIRANDO,
     DISPARANDO,
 }
-
+if (Obj_Boss.sprite_index != spr_boss_ataque_especial) {
+	
+    Obj_Boss.image_index = 0
+    
+}
 
 velocidade = 2 //crescer com o tempo
 fim_x = x
@@ -25,3 +29,4 @@ ponta_x = x;
 ponta_y = y;
 incremento = .25
 atirou = false
+pode_rodar = false

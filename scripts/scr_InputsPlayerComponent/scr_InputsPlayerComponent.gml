@@ -35,6 +35,17 @@ function InputsPlayerComponent(_owner, _max_speed) constructor {
          if ((_up xor _down) || (_left xor _right)) {
             var _dir = point_direction(0,0,(_right-_left),(_down - _up));
             move_dir = [(_right-_left), (_down - _up)];
+            if ((_right-_left) == 1) {
+            	owner.face = 0
+            }else if ((_right-_left) == -1) {
+            	owner.face = 2
+            }else if ((_down - _up) == 1) {
+            	owner.face = 3
+            }else if ((_down - _up) == -1) {
+            	owner.face = 1
+            }
+            owner.estado = 1
+            
             return [lengthdir_x(max_speed,_dir), lengthdir_y(max_speed,_dir)]
         }
     }
@@ -52,6 +63,7 @@ function InputsPlayerComponent(_owner, _max_speed) constructor {
         }
         if (mouse_check_button_pressed(mb_left) && pode_atacar_var && max_speed == max_speed_base) {
         	global.Event_bus.emit("ataquei", {})
+            owner.estado = 2
             pode_atacar_var = false
         }
     } 

@@ -1,8 +1,12 @@
 //========================================
 // Atualização do laser
 //========================================
-
-timer--;
+if (Obj_Boss.image_index >= Obj_Boss.image_number-2) {
+    Obj_Boss.image_index = Obj_Boss.image_number - 1
+    pode_rodar = true
+}
+if (pode_rodar) {
+		timer--;
 
 if (Obj_Boss.maestro.Estado_atual == "especial" || !instance_exists(Obj_Boss)) {
     instance_destroy(id)
@@ -141,5 +145,7 @@ if (timer <= 0)
     if (image_xscale <= 0)
     {
         global.Event_bus.emit("acabou_laser",{})
+        Obj_Boss.image_speed = 1
     }
+}
 }

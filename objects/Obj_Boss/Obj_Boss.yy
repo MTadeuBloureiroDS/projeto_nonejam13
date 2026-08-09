@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_boss_provisorio",
-    "path":"sprites/spr_boss_provisorio/spr_boss_provisorio.yy",
+    "name":"spr_boss_idle",
+    "path":"sprites/spr_boss_idle/spr_boss_idle.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_boss_ataque",
+    "path":"sprites/spr_boss_ataque/spr_boss_ataque.yy",
+  },
   "visible":true,
 }

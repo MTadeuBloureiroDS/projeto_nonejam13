@@ -54,9 +54,7 @@ estados_animacao = function(_valor)
             break;
         case "boss_morre":
                 show_message("O BOSS MORREU")
-                instance_destroy(Obj_Boss)
-                obj_camera.alvo = obj_cristal_final
-                alvo = obj_cristal_final
+                Obj_Boss.sprite_index = spr_boss_morte
             break;
         case "tirando_move":
                 obj_player.ta_cutscene = true

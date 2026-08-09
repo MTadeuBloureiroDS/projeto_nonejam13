@@ -2,6 +2,17 @@
 // Você pode escrever seu código neste editor
 //chamando o step do componente
 
+if ((mv.velh ==0 && mv.velv == 0)) {
+	estado = 0
+}
+if (mouse_check_button_pressed(mb_left) && inpts.pode_atacar_var && inpts.max_speed == inpts.max_speed_base) {
+	estado = 2 
+}
+if (inpts.max_speed != inpts.max_speed_base) {
+	estado = 3
+}
+sprite_index = sprites[estado][face]
+
 if (!ta_cutscene) {
 	mv.step()
     inpts.step()
@@ -35,4 +46,4 @@ if (instance_exists(obj_cristal_final)) {
 if (hp.vida_atual <= 0) {
 	layer_sequence_create("Assets_1",0,0,sq_transicao_morreu)
 }
-show_debug_message("PLAYER DESTRUIDO: " + string(id) + " TOTAL DE PLAYERS: " + string(instance_number(obj_player)))
+

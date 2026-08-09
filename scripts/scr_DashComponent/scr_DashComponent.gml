@@ -8,6 +8,7 @@ function DashComponent(_owner, _movement_actual) constructor{
       { 
         owner.inpts.max_speed = vel_dash
         timer = tempo_dash 
+        owner.sprite_index = owner.sprites[3][owner.face]
         obj_player.hp.invuneravel(tempo_dash)
       } 
       global.Event_bus.subscribe("ativa_dash", incrementa_speed) 
@@ -19,6 +20,7 @@ function DashComponent(_owner, _movement_actual) constructor{
         	timer = 0
         }
         if (timer <= 0) { 
+            estado = 0
             owner.inpts.max_speed = owner.inpts.max_speed_base 
         }
       } 

@@ -24,5 +24,15 @@ else
 
 offset_x = look_dir[0] * 20
 offset_y = look_dir[1] * 20
-
 itens_que_pode_dar_dano = [obj_teste_dano, Obj_Boss, obj_cristal_Perma]
+
+
+if (meu_pai.face == 0) {
+	image_angle = 0
+} else if (meu_pai.face == 1) {
+	image_angle = 90
+}else if (meu_pai.face == 2) {
+	image_angle = 180
+}else if (meu_pai.face == 3) {
+	image_angle = 270
+}
