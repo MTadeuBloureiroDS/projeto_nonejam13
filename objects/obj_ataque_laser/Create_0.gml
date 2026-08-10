@@ -23,8 +23,10 @@ pode_rodar = false
 
 destroi_laser = function()
 {
-    if (Obj_Boss.maestro.Estado_atual == "ataque") {
-    	global.Event_bus.emit("Atacou?",{})
+    if (instance_exists(Obj_Boss)) {
+    	 if (Obj_Boss.maestro.Estado_atual == "ataque") {
+    	   global.Event_bus.emit("Atacou?",{})
+        }
     }
     with (obj_cristal_Perma) {
     	usado = false
