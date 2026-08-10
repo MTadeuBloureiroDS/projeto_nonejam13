@@ -38,7 +38,10 @@ estados_animacao = function(_valor)
             
             break;
         case "inputs_back":
-                obj_player.ta_cutscene = false
+            if (instance_exists(obj_player)) {
+            	obj_player.ta_cutscene = false
+            }
+                
             
             break;
         case "porta":
@@ -53,7 +56,9 @@ estados_animacao = function(_valor)
                 Obj_Boss.sprite_index = spr_boss_morte
             break;
         case "tirando_move":
-                obj_player.ta_cutscene = true
+            if (instance_exists(obj_player)) {
+            	obj_player.ta_cutscene = true
+            }
             if (instance_exists(Obj_Boss)) {
             	Obj_Boss.ta_cutscene = true
             }
