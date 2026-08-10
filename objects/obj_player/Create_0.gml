@@ -1,3 +1,5 @@
+//setando o tamanho da GUI
+display_set_gui_size(512,288)
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 //chamando os components
@@ -17,7 +19,7 @@ mv = new SetSpeedComponent(self, .15, obj_chao)
 inpts = new InputsPlayerComponent(self, 8)
 dash = new DashComponent(self, inpts.max_speed)
 hp = new HearthComponent(self, 6)
-atk = new AtaqueComponent(self, game_get_speed(gamespeed_fps) /4, 50)
+atk = new AtaqueComponent(self, game_get_speed(gamespeed_fps) /4, 8)
 ta_cutscene = false
 ta_cutscene_func = function()
 {
@@ -37,3 +39,22 @@ comecei_atacar = function()
     
 }
 global.Event_bus.subscribe("ataquei", comecei_atacar)
+
+desenha_coracao = function(_x, _y)
+{
+    //desenahndo 3 corações vazios
+    var _w = sprite_get_width(spr_coracao) / 1.5
+    for (var i = 0; i < hp.max_health; i+=2) {
+    	draw_sprite(spr_coracao, 0, _x + i * _w, _y)
+    }
+    
+    //desenhando os corações cheios
+    for (var i = 0; i < hp.vida_atual; i+= 2) {
+        
+        //garantindo que meu img vai ficar com valor de 1, se a ultima vida for um numero impar
+        var _img = ((hp.vida_atual - i) != 1);
+    	draw_sprite(spr_coracao, _img + 1, _x + i * _w, _y)
+    }
+}
+timer_pisca = 0
+tempo_pisca = 8

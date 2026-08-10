@@ -1,8 +1,11 @@
 
 rand = irandom_range(1,3)
-if (Obj_Boss.maestro.Estado_atual == "ataque") {
-	global.Event_bus.emit("Atacou?",{})
+if (instance_exists(Obj_Boss)) {
+	if (Obj_Boss.maestro.Estado_atual == "ataque") {
+	   global.Event_bus.emit("Atacou?",{})
+    }
 }
+
 
 limite = 3;
 ds_list_add(global.cristais, id);
@@ -101,3 +104,6 @@ reflete_laser = function(_nivel)
         alvo_y = dy;
     }
 }
+
+timer_pisca = 0
+tempo_pisca = 8

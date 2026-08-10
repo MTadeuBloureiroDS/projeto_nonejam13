@@ -19,10 +19,15 @@ function HearthComponent(_owner, _max_health) constructor {
     {
         if (invuneravel_flag) exit;
         vida_atual -= _amount
+        owner.timer_pisca = owner.tempo_pisca 
     }
 
     step = function()
     {
+         owner.timer_pisca--;
+        if ( owner.timer_pisca <= 0) {
+        	 owner.timer_pisca = 0
+        }
         if (invuneravel_flag) {
         	invuneravel_timer--;
             owner.image_alpha = sin(get_timer() / 100000)

@@ -34,7 +34,6 @@ estados_animacao = function(_valor)
             
             break;
         case "muda_room":
-                show_message("MUDOU DE ROOM LEGAL!")
                 room_goto(rm_final)
             
             break;
@@ -43,17 +42,14 @@ estados_animacao = function(_valor)
             
             break;
         case "porta":
-                show_message("AGORA VOCE PODE SAIR DAQUI!")
             obj_saida.libera_saida = true
             obj_camera.alvo = obj_saida
             
             break;
         case "camera_player":
-                show_message("AGORA VOCE TEM A CAMERA")
                 obj_camera.alvo = obj_player
             break;
         case "boss_morre":
-                show_message("O BOSS MORREU")
                 Obj_Boss.sprite_index = spr_boss_morte
             break;
         case "tirando_move":
@@ -63,7 +59,7 @@ estados_animacao = function(_valor)
             }
             break;
         case "transformacao":
-                obj_player.sprite_index = spr_boss_provisorio
+                obj_player.sprite_index = spr_boss_idle
             break;
         case "player_centro":
                 pode_mover = true

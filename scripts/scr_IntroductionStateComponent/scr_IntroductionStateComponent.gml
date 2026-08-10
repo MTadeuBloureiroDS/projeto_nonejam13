@@ -26,7 +26,7 @@ function IntroductionStateComponent(_owner, _tempo_introduc) constructor {
                 pode_rodar = false
                 timer_introduc = tempo_introduc
                 global.pacifista_flag = true;
-                global.pacifista = game_get_speed(gamespeed_fps) * 20
+                global.pacifista = game_get_speed(gamespeed_fps) * 35
             }
         }
     }

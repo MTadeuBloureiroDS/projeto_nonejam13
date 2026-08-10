@@ -1,4 +1,4 @@
-
+hp.step()
 
 if (!ta_cutscene) {
     maestro.step()
@@ -9,13 +9,11 @@ if (!ta_cutscene) {
 }
 
 if (hp.vida_atual <= hp.max_health * .75 && hp.vida_atual > hp.max_health * .40 && !pode_valida_70) {
-	show_message("TESTE TESTE 124")
     global.Event_bus.emit("Vida abaixo 75%",{})
     pode_valida_70 = true
 }else if (hp.vida_atual <= hp.max_health * .40 && !pode_valida_40) {
 	global.Event_bus.emit("Vida abaixo 40%",{})
     pode_valida_40 = true
-    show_message("HAHAHAHA")
 }else if (hp.vida_atual <= hp.max_health * .20 && !pode_valida_20) {
 	global.Event_bus.emit("Vida abaixo 20%",{})
     pode_valida_20 = true

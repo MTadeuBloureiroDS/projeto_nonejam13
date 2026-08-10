@@ -2,16 +2,7 @@
 // Você pode escrever seu código neste editor
 //chamando o step do componente
 
-if ((mv.velh ==0 && mv.velv == 0)) {
-	estado = 0
-}
-if (mouse_check_button_pressed(mb_left) && inpts.pode_atacar_var && inpts.max_speed == inpts.max_speed_base) {
-	estado = 2 
-}
-if (inpts.max_speed != inpts.max_speed_base) {
-	estado = 3
-}
-sprite_index = sprites[estado][face]
+
 
 if (!ta_cutscene) {
 	mv.step()
@@ -21,6 +12,20 @@ if (!ta_cutscene) {
     hp.step()
     
     mv.set_speed(inpts.set_inputs())
+    
+    
+    
+    if ((mv.velh ==0 && mv.velv == 0)) {
+	estado = 0
+    }
+    if (mouse_check_button_pressed(mb_left) && inpts.pode_atacar_var && inpts.max_speed == inpts.max_speed_base) {
+    	estado = 2 
+    }
+    if (inpts.max_speed != inpts.max_speed_base) {
+    	estado = 3
+    }
+    sprite_index = sprites[estado][face]
+    
 }else {
     mv.velh = 0
     mv.velv = 0

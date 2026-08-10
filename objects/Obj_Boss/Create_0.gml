@@ -18,3 +18,5 @@ pode_valida_70 = false
 pode_valida_40 = false
 pode_valida_20 = false
 pode_valida_0 = false
+timer_pisca = 0
+tempo_pisca = 8

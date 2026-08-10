@@ -5,7 +5,6 @@ function scr_AttackSpecialComponent(_owner) constructor{
     criar_ataque = function()
     {
         if (!global.criou_especial) {
-            show_message("AAAAA")
             instance_create_layer(owner.x,owner.y, "Boss", obj_ataque_linha_cristal)
             global.criou_especial = true
         }

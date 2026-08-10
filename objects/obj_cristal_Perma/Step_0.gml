@@ -1,3 +1,4 @@
+hp.step()
 if (global.pause) {
 	exit;
 }
