@@ -27,8 +27,6 @@ if (!ta_cutscene) {
     sprite_index = sprites[estado][face]
     
 }else {
-    estado = 0
-    sprite_index = sprites[estado][face]
     mv.velh = 0
     mv.velv = 0
 }
