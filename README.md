@@ -74,7 +74,10 @@ Alguns dos conceitos e recursos técnicos aplicados foram:
 
 ## Documentação
 
-O projeto também contou com a elaboração de um **Game Design Document (GDD)**, utilizado para estruturar a proposta, definir as mecânicas, planejar os comportamentos do chefe e estabelecer as condições dos diferentes finais.
+O projeto possui um Game Design Document (GDD), contendo a proposta,
+mecânicas, filosofia de design e condições dos finais.
+
+📄 [Acessar o GDD](GDD.pdf)
 
 ## Sobre o projeto
 
